@@ -27,12 +27,18 @@ body{
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 2.5rem;
     margin-top:2rem;
     width: 420px;
     height: 110px;
     background-color:#a8e0de;
     border-radius: 10px;
+    border: none;
+}
+.screen #input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    font-size: 2.5rem;
 }
 .numpad{
     width: 435px;
